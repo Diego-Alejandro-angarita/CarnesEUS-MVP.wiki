@@ -16,12 +16,22 @@
 
 Nombre | Correo institucional | Foto | Rol
 -- | -- | -- | --
-Juan José Montoya | (pendiente) | (pendiente) | Desarrollador
-Miguel Aguilar | (pendiente) | (pendiente) | Desarrollador
-Valentina Hidalgo | (pendiente) | (pendiente) | Scrum Master
-Diego Angarita | (pendiente) | (pendiente) | Desarrollador
-Juan Miguel Arriola | (pendiente) | (pendiente) | UX
-David Osorio | (pendiente) | (pendiente) | Analista de Datos e IA
+Juan José Montoya | (pendiente) |  | Desarrollador
+Miguel Aguilar | (pendiente) | 
+<img width="346" height="340" alt="image" src="https://github.com/user-attachments/assets/f186c7b2-636d-40ce-aef8-dcc04d48e3bc" />
+ | Desarrollador
+Valentina Hidalgo | (pendiente) |  
+<img width="960" height="1280" alt="vh" src="https://github.com/user-attachments/assets/3a450140-90a0-483a-a4f8-b5634ad7b87d" />
+| Scrum Master
+Diego Angarita | (pendiente) | 
+<img width="900" height="1600" alt="da" src="https://github.com/user-attachments/assets/eb68e1fa-e12e-4dc8-9536-023a284a151c" />
+ | Desarrollador
+Juan Miguel Arriola | (pendiente) | 
+<img width="612" height="1280" alt="jm" src="https://github.com/user-attachments/assets/e1dca95d-620f-49ce-ad1a-7984f0da6981" />
+ | UX
+David Osorio | (pendiente) | 
+<img width="960" height="1280" alt="do" src="https://github.com/user-attachments/assets/faa73feb-e846-4926-b162-806333655280" />
+ | Analista de Datos e IA
 
 
 <blockquote>
