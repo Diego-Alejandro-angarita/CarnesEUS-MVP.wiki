@@ -16,26 +16,16 @@
 
 Nombre | Correo institucional | Foto | Rol
 -- | -- | -- | --
-Juan José Montoya | (pendiente) |  | Desarrollador
-Miguel Aguilar | (pendiente) | 
-<img width="346" height="340" alt="image" src="https://github.com/user-attachments/assets/f186c7b2-636d-40ce-aef8-dcc04d48e3bc" />
- | Desarrollador
-Valentina Hidalgo | (pendiente) |  
-<img width="960" height="1280" alt="vh" src="https://github.com/user-attachments/assets/3a450140-90a0-483a-a4f8-b5634ad7b87d" />
-| Scrum Master
-Diego Angarita | (pendiente) | 
-<img width="900" height="1600" alt="da" src="https://github.com/user-attachments/assets/eb68e1fa-e12e-4dc8-9536-023a284a151c" />
- | Desarrollador
-Juan Miguel Arriola | (pendiente) | 
-<img width="612" height="1280" alt="jm" src="https://github.com/user-attachments/assets/e1dca95d-620f-49ce-ad1a-7984f0da6981" />
- | UX
-David Osorio | (pendiente) | 
-<img width="960" height="1280" alt="do" src="https://github.com/user-attachments/assets/faa73feb-e846-4926-b162-806333655280" />
- | Analista de Datos e IA
+Juan José Montoya | (pendiente) | (pendiente) | Desarrollador
+Miguel Aguilar | (pendiente) |   | Desarrollador
+Valentina Hidalgo | (pendiente) |   | Scrum Master
+Diego Angarita | (pendiente) |   | Desarrollador
+Juan Miguel Arriola | (pendiente) |   | UX
+David Osorio | (pendiente) |   | Analista de Datos e IA
 
 
 <blockquote>
-<p>Recuerda completar correo institucional y foto de cada integrante antes de subirlo a la Wiki — la rúbrica lo pide explícitamente.</p>
+<p>Recuerda completar el correo institucional de cada integrante, y subir tu foto (Juan José) antes de publicar la Wiki.</p>
 </blockquote>
 <h3>Público objetivo y contexto</h3>
 <p><strong>Tipos de usuario:</strong></p>
@@ -49,20 +39,7 @@ David Osorio | (pendiente) |
 <li>Sistema/servicio de gestión de domicilios (interno o tercerizado, para la entrega de pedidos).</li>
 <li>Panel administrativo interno (para que el personal de la carnicería gestione inventario, pedidos y precios).</li>
 </ul>
-<blockquote>
-<p>📌 <strong>Recomendación:</strong> incluir aquí un diagrama de contexto que muestre al Cliente, al Sistema E-commerce, la Pasarela de Pagos, el Servicio de Domicilios y el Panel Administrativo, con las flechas de interacción entre ellos.</p>
-</blockquote>
 <h3>Descripción del proceso de interacción</h3>
-<p><em>(Sección pendiente de completar con el detalle del flujo — ej. cliente ingresa → navega catálogo → agrega al carrito → paga → recibe domicilio; y el flujo del administrador/carnicero para gestión de pedidos e inventario.)</em></p>
-<h3>Glosario de términos</h3>
-<ul>
-<li><strong>Corte de carne:</strong> porción o pieza específica de carne (ej. lomo, costilla, molida), clasificada según su ubicación anatómica y forma de preparación.</li>
-<li><strong>Carnicería:</strong> establecimiento especializado en la venta de carnes y derivados.</li>
-<li><strong>E-commerce:</strong> comercio electrónico; venta de productos o servicios a través de internet.</li>
-<li><strong>Domicilio:</strong> servicio de entrega del pedido en la dirección indicada por el cliente.</li>
-<li><strong>Pasarela de pagos:</strong> servicio tecnológico que permite procesar pagos electrónicos de forma segura.</li>
-<li><strong>Catálogo:</strong> listado de productos disponibles para la venta, con su información (precio, descripción, disponibilidad).</li>
-<li><strong>Carrito de compras:</strong> funcionalidad que permite al cliente seleccionar y acumular productos antes de finalizar la compra.</li>
-</ul></body></html><!--EndFragment-->
+<p><em>(Sección pendiente de completar con el detalle del flujo — ej. cliente ingresa → navega catálogo → agrega al carrito → paga → recibe domicilio; y el flujo del administrador/carnicero para gestión de pedidos e inventario.)</em></p></body></html><!--EndFragment-->
 </body>
 </html>
