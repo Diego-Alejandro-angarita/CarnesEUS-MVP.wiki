@@ -16,12 +16,12 @@
 
 Nombre | Correo institucional | Foto | Rol
 -- | -- | -- | --
-Juan José Montoya | jjmontoya5@eafit.edu.co || Desarrollador
-Miguel Aguilar | maaguilarg@eafit.edu.co |   | Desarrollador
+Juan José Montoya | jjmontoya5@eafit.edu.co |<img width="100" height="100" alt="WhatsApp Image 2026-07-29 at 12 54 11" src="https://github.com/user-attachments/assets/60a01101-f682-4fbc-9c0b-a7d8b020674e" />| Desarrollador
+Miguel Aguilar | maaguilarg@eafit.edu.co |<img width="100" height="100" alt="WhatsApp Image 2026-07-29 at 13 08 11" src="https://github.com/user-attachments/assets/81a173a9-dfa0-4070-b965-e5ab998ec90c" />| Desarrollador
 Valentina Hidalgo | vhidalgou@eafit.edu.co |<img width="100" height="100" alt="valentina" src="https://github.com/user-attachments/assets/fe7499dc-726c-4688-9bfa-8b42dfef64b2" />| Scrum Master
-Diego Angarita | maaguilarg@eafit.edu.co |   | Desarrollador
-Juan Miguel Arriola | jmarriolam@eafit.edu.co |   | UX
-David Osorio | maaguilarg@eafit.edu.co |   | Analista de Datos e IA
+Diego Angarita | maaguilarg@eafit.edu.co |<img width="100" height="100`" alt="WhatsApp Image 2026-07-29 at 13 23 58" src="https://github.com/user-attachments/assets/d2b89407-76f8-4627-bfc5-fc075fa808ba" />| Desarrollador
+Juan Miguel Arriola | jmarriolam@eafit.edu.co |<img width="100" height="100" alt="WhatsApp Image 2026-07-29 at 13 26 26" src="https://github.com/user-attachments/assets/55a1a852-67b3-49e4-aa38-cc2a965dc956" />| UX
+David Osorio | maaguilarg@eafit.edu.co |<img width="100" height="100" alt="WhatsApp Image 2026-07-29 at 12 55 18" src="https://github.com/user-attachments/assets/b0f415ee-4e02-4a7b-b994-624f19ceaa0d" />| Analista de Datos e IA
 
 
 <blockquote>
