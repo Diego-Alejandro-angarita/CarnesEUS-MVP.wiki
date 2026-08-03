@@ -25,7 +25,6 @@ David Osorio | maaguilarg@eafit.edu.co |<img width="100" height="100" alt="Whats
 
 
 <blockquote>
-<p>Recuerda completar el correo institucional de cada integrante, y subir tu foto (Juan José) antes de publicar la Wiki.</p>
 </blockquote>
 <h3>Público objetivo y contexto</h3>
 <p><strong>Tipos de usuario:</strong></p>
