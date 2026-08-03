@@ -16,12 +16,13 @@
 
 Nombre | Correo institucional | Foto | Rol
 -- | -- | -- | --
-Juan José Montoya | (pendiente) | (pendiente) | Desarrollador
-Miguel Aguilar | (pendiente) |   | Desarrollador
-Valentina Hidalgo | (pendiente) |   | Scrum Master
-Diego Angarita | (pendiente) |   | Desarrollador
-Juan Miguel Arriola | (pendiente) |   | UX
-David Osorio | (pendiente) |   | Analista de Datos e IA
+Juan José Montoya | jjmontoya5@eafit.edu.co |<img width="1200" height="1600" alt="WhatsApp Image 2026-07-29 at 13 12 06" src="https://github.com/user-attachments/assets/fe7499dc-726c-4688-9bfa-8b42dfef64b2" />
+| Desarrollador
+Miguel Aguilar | maaguilarg@eafit.edu.co |   | Desarrollador
+Valentina Hidalgo | vhidalgou@eafit.edu.co || Scrum Master
+Diego Angarita | maaguilarg@eafit.edu.co |   | Desarrollador
+Juan Miguel Arriola | jmarriolam@eafit.edu.co |   | UX
+David Osorio | maaguilarg@eafit.edu.co |   | Analista de Datos e IA
 
 
 <blockquote>
