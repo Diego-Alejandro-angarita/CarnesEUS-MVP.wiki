@@ -18,9 +18,7 @@ Nombre | Correo institucional | Foto | Rol
 -- | -- | -- | --
 Juan José Montoya | jjmontoya5@eafit.edu.co || Desarrollador
 Miguel Aguilar | maaguilarg@eafit.edu.co |   | Desarrollador
-
 Valentina Hidalgo | vhidalgou@eafit.edu.co |<img width="100" height="100" alt="valentina" src="https://github.com/user-attachments/assets/fe7499dc-726c-4688-9bfa-8b42dfef64b2" />| Scrum Master
-
 Diego Angarita | maaguilarg@eafit.edu.co |   | Desarrollador
 Juan Miguel Arriola | jmarriolam@eafit.edu.co |   | UX
 David Osorio | maaguilarg@eafit.edu.co |   | Analista de Datos e IA
