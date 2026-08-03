@@ -1,6 +1,69 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Deliverable 1 - Sprint 0: Definición del Producto y Arquitectura</h1>
+<h2>1. Definición del Producto</h2>
+<h3>1.1 Descripción del problema y su solución software</h3>
+<p>Actualmente, muchas carnicerías tradicionales dependen exclusivamente de la venta física en tienda, lo que limita su alcance de clientes y su capacidad de crecimiento. Los clientes deben desplazarse físicamente al local, no tienen visibilidad previa de los cortes disponibles, sus precios o presentaciones, y no cuentan con opciones de pago digital ni de entrega a domicilio. Esto representa una barrera tanto para clientes actuales (que buscan comodidad) como para clientes potenciales que preferirían comprar en línea.</p>
+<p>Para resolver esta problemática, se propone el desarrollo de una <strong>plataforma de e-commerce para carnicería</strong>, que permita:</p>
+<ul>
+<li>Mostrar el catálogo de cortes de carne disponibles (con fotos, descripciones, precios y presentaciones).</li>
+<li>Realizar pedidos en línea de forma sencilla.</li>
+<li>Procesar pagos digitales de manera segura.</li>
+<li>Gestionar el domicilio de los pedidos hasta la puerta del cliente.</li>
+</ul>
+<p>Con esto, la carnicería busca expandir su base de clientes, modernizar su operación y ofrecer una experiencia de compra más ágil, cómoda y eficiente.</p>
+<h3>1.2 Personas y roles del proyecto</h3>
+
+Nombre | Correo institucional | Foto | Rol
+-- | -- | -- | --
+Juan José Montoya | jjmontoya5@eafit.edu.co | <img width="80" height="80" alt="Juan José Montoya" src="https://github.com/user-attachments/assets/60a01101-f682-4fbc-9c0b-a7d8b020674e" /> | Desarrollador
+Miguel Aguilar | maaguilarg@eafit.edu.co | <img width="80" height="80" alt="Miguel Aguilar" src="https://github.com/user-attachments/assets/81a173a9-dfa0-4070-b965-e5ab998ec90c" /> | Desarrollador
+Valentina Hidalgo | vhidalgou@eafit.edu.co | <img width="80" height="80" alt="Valentina Hidalgo" src="https://github.com/user-attachments/assets/fe7499dc-726c-4688-9bfa-8b42dfef64b2" /> | Scrum Master
+Diego Angarita | maaguilarg@eafit.edu.co | <img width="80" height="80" alt="Diego Angarita" src="https://github.com/user-attachments/assets/d2b89407-76f8-4627-bfc5-fc075fa808ba" /> | Desarrollador
+Juan Miguel Arriola | jmarriolam@eafit.edu.co | <img width="80" height="80" alt="Juan Miguel Arriola" src="https://github.com/user-attachments/assets/55a1a852-67b3-49e4-aa38-cc2a965dc956" /> | UX
+David Osorio | maaguilarg@eafit.edu.co | <img width="80" height="80" alt="David Osorio" src="https://github.com/user-attachments/assets/b0f415ee-4e02-4a7b-b994-624f19ceaa0d" /> | Analista de Datos e IA
+
+
+<h2>4. Sprint 1 Planning</h2>
+<h2>5. Diseño de la Arquitectura</h2>
+<h3>5.1 Alcance del MVP</h3>
+<p><strong>Dentro del alcance:</strong> registro/login, CRUD de productos y disponibilidad, catálogo (búsqueda/filtros/ficha), carrito, checkout con pago, estados del pedido, promociones básicas, zona de cobertura, diseño responsive.</p>
+<p><strong>Fuera de alcance (V2):</strong> reseñas y calificaciones, panel administrativo avanzado, motor de recomendaciones con analítica avanzada.</p>
+<h3>5.2 Dimensiones del sistema y Requisitos No Funcionales</h3>
+<ul>
+<li>50–150 usuarios concurrentes en hora pico · catálogo de 100–500 productos</li>
+<li>Respuesta: páginas &lt;2s, backend &lt;800ms · disponibilidad 99%</li>
+<li>Seguridad: tráfico cifrado, contraseñas cifradas, sesiones con expiración, datos de tarjeta nunca almacenados (los maneja el proveedor de pagos), mitigaciones básicas de seguridad web</li>
+<li>Mobile-first, buen contraste · arquitectura modular pensada para crecer</li>
+</ul>
+<h3>5.3 Modelado del dominio</h3>
+<p>Usuario, Dirección, Categoría, Producto, Carrito, ItemCarrito, Pedido, ItemPedido, Pago, Promoción — con sus relaciones (ver diagrama entidad-relación adjunto).</p>
+&lt;img width="600" alt="Diagrama entidad-relación" src="https://github.com/user-attachments/assets/333d3365-2ac0-45b4-b4bd-51d21d19a6e2" /&gt;
+<h3>5.4 Componentes del sistema</h3>
+<ul>
+<li>Frontend web: SPA responsive con catálogo, carrito, checkout y panel admin embebido por rol</li>
+<li>Backend: monolito modular (auth, catálogo, carrito/pedidos, pagos, notificaciones) — sin microservicios, por tamaño de equipo y plazo</li>
+<li>Base de datos: modelo relacional</li>
+<li>Pasarela de pago: proveedor externo, nunca se almacenan datos de tarjeta</li>
+<li>Almacenamiento de imágenes: servicio externo con distribución acelerada</li>
+<li>Analítica: reportes básicos de ventas; motor de sugerencias más avanzado queda para V2</li>
+</ul>
+<h3>5.5 Diagrama de componentes</h3>
+&lt;img width="500" alt="Diagrama de componentes" src="https://github.com/user-attachments/assets/3d8dc928-5135-414d-a0d1-32f5f7f044b1" /&gt;
+<p>Cliente/Administrador → Frontend → Backend → Base de datos + Servicios externos (ver diagrama adjunto).</p>
+<p>Justificación: monolito modular por su bajo costo operativo frente a microservicios, adecuado para el alcance y el plazo del MVP; los servicios externos quedan desacoplados para poder aislarse más adelante sin tocar el resto del sistema.</p>
+<h2>6. Diseño de Interfaces</h2>
+<h3>6.1 Prototipo</h3>
+<p>Lo primero que verá el usuario al entrar en la aplicación será una página de log in.</p>
+&lt;img width="951" height="1126" alt="Pantalla de login" src="https://github.com/user-attachments/assets/f84eb317-1cac-439f-841d-00e1df2a8eaf" /&gt;
+<p>Al iniciar sesión (o crear una cuenta en el caso de que no tenga una), el usuario será redirigido a la página de la tienda.</p>
+&lt;img width="1054" height="971" alt="Pantalla de tienda 1" src="https://github.com/user-attachments/assets/ffa2ff53-e9ae-49b9-a253-ec084c2de4db" /&gt;
+&lt;img width="1041" height="807" alt="Pantalla de tienda 2" src="https://github.com/user-attachments/assets/75790dd4-85a1-4ba6-ba3e-34fe87402e15" /&gt;
+&lt;img width="1021" height="982" alt="Pantalla de tienda 3" src="https://github.com/user-attachments/assets/e77cd300-4c15-426b-8723-54df84b33743" /&gt;
+<h3>6.2 Prueba de prototipo</h3>
+<h2>7. Sustentación</h2></body></html><!--EndFragment-->
+</body>
+</html># Deliverable 1 - Sprint 0: Definición del Producto y Arquitectura
 
 ## 1. Definición del Producto
 
@@ -167,7 +230,15 @@ Justificación: monolito modular por su bajo costo operativo frente a microservi
 
 ### 6.1 Prototipo
 
+Lo primero que verá el usuario al entrar en la aplicación será una página de log in.
 
+<img width="951" height="1126" alt="Pantalla de login" src="https://github.com/user-attachments/assets/f84eb317-1cac-439f-841d-00e1df2a8eaf" />
+
+Al iniciar sesión (o crear una cuenta en el caso de que no tenga una), el usuario será redirigido a la página de la tienda.
+
+<img width="1054" height="971" alt="Pantalla de tienda 1" src="https://github.com/user-attachments/assets/ffa2ff53-e9ae-49b9-a253-ec084c2de4db" />
+<img width="1041" height="807" alt="Pantalla de tienda 2" src="https://github.com/user-attachments/assets/75790dd4-85a1-4ba6-ba3e-34fe87402e15" />
+<img width="1021" height="982" alt="Pantalla de tienda 3" src="https://github.com/user-attachments/assets/e77cd300-4c15-426b-8723-54df84b33743" />
 
 ### 6.2 Prueba de prototipo
 
