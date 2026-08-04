@@ -41,8 +41,12 @@ Con esto, la carnicería busca expandir su base de clientes, modernizar su opera
 - Sistema/servicio de gestión de domicilios (interno o tercerizado, para la entrega de pedidos).
 - Panel administrativo interno (para que el personal de la carnicería gestione inventario, pedidos y precios).
 
+<img width="815" height="371" alt="Screenshot 2026-08-04 at 2 27 49 PM" src="https://github.com/user-attachments/assets/3ec91a50-247b-48c3-b677-8cc5b45de4b1" />
+
+
 ### 1.4 Descripción del proceso de interacción
 
+<img width="686" height="1246" alt="image" src="https://github.com/user-attachments/assets/b0e2e6a7-b539-49a8-aab8-827aa2324fc4" />
 
 
 ### 1.5 Glosario de términos
