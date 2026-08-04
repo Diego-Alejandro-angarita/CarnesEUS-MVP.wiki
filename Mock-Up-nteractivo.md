@@ -14,5 +14,5 @@
 <img width="1060" height="654" alt="image" src="https://github.com/user-attachments/assets/fba3e6f2-5761-4e8c-b3d3-9cf94c10a0e0" />
 
 
-
+### link al repositorio del mock up: https://github.com/Diego-Alejandro-angarita/EcommerceMVPForCarnesEUs_MockUP
 
