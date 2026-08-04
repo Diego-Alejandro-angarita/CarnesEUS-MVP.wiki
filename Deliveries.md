@@ -101,6 +101,10 @@ Con esto, la carnicería busca expandir su base de clientes, modernizar su opera
 
 ### 3.1 Story Mapping
 
+### Usuario
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/f384ab31-373e-4ef5-930a-a0ddf7d9ce91" />
+
+
 
 
 ### 3.2 Backlog
