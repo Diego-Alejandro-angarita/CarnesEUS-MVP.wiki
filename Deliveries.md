@@ -185,9 +185,3 @@ Al iniciar sesión (o crear una cuenta en el caso de que no tenga una), el usuar
 <img width="1054" height="971" alt="Pantalla de tienda 1" src="https://github.com/user-attachments/assets/ffa2ff53-e9ae-49b9-a253-ec084c2de4db" />
 <img width="1041" height="807" alt="Pantalla de tienda 2" src="https://github.com/user-attachments/assets/75790dd4-85a1-4ba6-ba3e-34fe87402e15" />
 <img width="1021" height="982" alt="Pantalla de tienda 3" src="https://github.com/user-attachments/assets/e77cd300-4c15-426b-8723-54df84b33743" />
-
-### 6.2 Prueba de prototipo
-
-
-
-## 7. Sustentación
