@@ -86,7 +86,16 @@ Con esto, la carnicería busca expandir su base de clientes, modernizar su opera
 
 ### 2.2 Análisis de la competencia
 
+# Análisis de la competencia
 
+| Criterio | La Fazenda | La Carnicerie | Merkarnes |
+|----------|------------|---------------|------------|
+| **Empresa** | Agropecuaria Aliar S.A. | La Carnicerie SAS | Merkarnes |
+| **Funcionalidad** | Venta de carne de cerdo, tienda virtual, recetas, pedidos en línea y distribución nacional. | Venta de carnes premium, compra por categorías, domicilios, pedidos por WhatsApp y pago en línea. | Catálogo de carnes, pedidos en línea, domicilios, pagos digitales y promociones. |
+| **Costo** | Acceso gratuito a la plataforma; el cliente solo paga los productos adquiridos. | Acceso gratuito; productos desde aproximadamente **$16.500 COP** según el corte seleccionado. | Acceso gratuito; precios variables según el producto y peso seleccionado. |
+| **UX** | Interfaz sencilla y organizada por categorías, con navegación intuitiva. | Diseño moderno, búsqueda rápida y proceso de compra simple. | Plataforma fácil de usar, enfocada en compras rápidas y promociones. |
+| **Modelo de negocio** | Venta directa de productos cárnicos y distribución nacional. | Comercio electrónico especializado en carnes premium con servicio a domicilio. | Venta minorista de carnes frescas mediante tienda virtual y domicilios. |
+| **Factor diferenciador de nuestro proyecto** | Nuestro sistema incluirá un **dashboard administrativo** con gestión de inventario, proveedores, clientes, pedidos y reportes en tiempo real. | Además de las ventas, ofrecerá **control de inventario, alertas de bajo stock, gestión de empleados y estadísticas de ventas**. | Incorporará **analítica de ventas, pronóstico de demanda, control de vencimientos y gestión integral del negocio**, funcionalidades que van más allá de una tienda en línea. |
 
 ## 3. User Story Mapping y Backlog del Producto
 
