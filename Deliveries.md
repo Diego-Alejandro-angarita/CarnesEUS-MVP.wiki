@@ -46,7 +46,7 @@ Con esto, la carnicería busca expandir su base de clientes, modernizar su opera
 
 ### 1.4 Descripción del proceso de interacción
 
-<img width="686" height="1246" alt="image" src="https://github.com/user-attachments/assets/b0e2e6a7-b539-49a8-aab8-827aa2324fc4" />
+<img width="686" height="1246" alt="image" src="https://github.com/user-attachments/assets/12c6b4cf-2047-45d8-8d9e-ea83abc5d040" />
 
 
 ### 1.5 Glosario de términos
