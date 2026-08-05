@@ -140,7 +140,20 @@ Con esto, la carnicería busca expandir su base de clientes, modernizar su opera
 
 ## 4. Sprint 1 Planning
 
+## 4. Sprint 1 Planning
 
+| Historia de Usuario | Tareas | Criterios de aceptación | Estimación | Responsable |
+|---|---|---|---|---|
+| **FR-01 – Registro de cliente** | - Formulario de registro<br>- Endpoint con validaciones<br>- Cifrado de contraseña | - Registro exitoso con datos válidos<br>- Error si el correo ya existe | 5 pts | Juan José Montoya |
+| **FR-02 – Inicio de sesión** | - Formulario de login<br>- Endpoint de autenticación<br>- Manejo de sesión | - Acceso con credenciales correctas<br>- Error genérico si son incorrectas | 3 pts | Miguel Aguilar |
+| **FR-00 – Catálogo de productos** | - Vista de catálogo<br>- Endpoint de listado paginado | - Se listan productos con foto, precio y disponibilidad | 5 pts | Diego Angarita |
+| **FR-07 – Buscar productos / FR-08 – Filtrar productos** | - Barra de búsqueda<br>- Filtros por categoría/precio<br>- Endpoint de búsqueda/filtrado | - Resultados relevantes al buscar<br>- Mensaje si no hay coincidencias | 5 pts | Miguel Aguilar |
+| **FR-16 – Ficha de producto** | - Vista de detalle<br>- Endpoint de detalle por ID | - Se muestra info completa (fotos, precio, descripción, presentaciones) | 2 pts | Juan José Montoya |
+| **FR-03 – Crear producto / FR-04 – Modificar producto / FR-05 – Eliminar producto / FR-09 – Cambiar disponibilidad** | - CRUD de productos en panel admin<br>- Validaciones de campos<br>- Toggle de disponibilidad | - Un admin puede crear, editar y eliminar productos<br>- Un producto no disponible no se puede agregar al carrito | 8 pts | Diego Angarita |
+| **FR-10 – Carrito de compras** | - Agregar/quitar productos<br>- Cálculo de subtotal | - El usuario puede agregar y quitar productos<br>- El total se actualiza correctamente | 5 pts | Juan José Montoya |
+| **FR-14 – Diseño responsive** | - Adaptar catálogo, login y ficha de producto a mobile/tablet/desktop | - La interfaz se visualiza correctamente en los tres tamaños de pantalla | 3 pts | Juan Miguel Arriola |
+
+**Total del sprint:** 36 puntos
 
 ## 5. Diseño de la Arquitectura
 
