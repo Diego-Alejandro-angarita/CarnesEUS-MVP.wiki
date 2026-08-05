@@ -1,6 +1,6 @@
 ### [Home](Home)
 
 **Sprint 0**
-- [Arquitectura](Sprint0/Arquitectura)
+- [Arquitectura](https://github.com/Diego-Alejandro-angarita/CarnesEUS-MVP/wiki/Arquitectura)
 - [Deliveries](Sprint0/Deliveries)
 - [Mock Up Interactivo](Sprint0/Mock-Up-Interactivo)
