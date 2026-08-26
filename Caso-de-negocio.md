@@ -17,6 +17,7 @@ Investigación de mercado
 Se analizaron tres competidores directos del sector:
 
 La Fazenda (Agropecuaria Aliar S.A.): tienda virtual, recetas, distribución nacional, acceso gratuito. Su fortaleza es la escala de producción y distribución que le da su respaldo corporativo. Su debilidad es que, al operar a nivel masivo, pierde el trato cercano y la especialización de una carnicería de barrio.
+
 La Carnicerie SAS: carnes premium, pedidos por WhatsApp, pago en línea, productos desde $16.500 COP. Su fortaleza es un posicionamiento premium claro con diseño moderno y búsqueda rápida. Su debilidad es que el precio de entrada limita su mercado a un segmento de mayor poder adquisitivo, y no ofrece herramientas de gestión operativa para el negocio.
 Merkarnes: catálogo, domicilios, pagos digitales, promociones. Su fortaleza es la amplitud de catálogo y el enfoque en compras rápidas. Su debilidad es que no tiene un factor de especialización claro frente a los otros dos.
 
