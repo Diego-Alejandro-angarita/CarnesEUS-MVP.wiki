@@ -6,4 +6,4 @@
 - [Mock Up Interactivo](https://github.com/Diego-Alejandro-angarita/CarnesEUS-MVP/wiki/Mock-Up-Interactivo)
 
 **Sprint 1**
-- [Caso de negocio](
+- [Caso de negocio](https://github.com/Diego-Alejandro-angarita/CarnesEUS-MVP/wiki/Caso-de-negocio)
