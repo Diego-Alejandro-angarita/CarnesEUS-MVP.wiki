@@ -1,18 +1,18 @@
-## Sección 1. Descripción del Negocio
+# Sección 1. Descripción del Negocio
 
-# Descripción del Negocio
+##  Descripción del Negocio
 
 CarnesEUS es una carnicería tradicional que hoy vende únicamente en tienda física. Esto limita su alcance de clientes: la gente tiene que desplazarse hasta el local, no conoce los cortes disponibles ni sus precios de antemano, y no existen opciones de pago digital ni de entrega a domicilio. CarnesEUS-MVP es la plataforma de e-commerce que resuelve esta problemática mediante un catálogo con fotos, descripciones y precios, pedidos en línea, pago digital seguro y gestión de domicilios.
 
-# Misión y Visión
+## Misión y Visión
 
 Misión: Modernizar la experiencia de compra de carnicería tradicional, dándole a los clientes un canal digital simple y confiable para consultar el catálogo, comprar y recibir sus pedidos en casa, sin sacrificar la calidad y confianza del negocio de barrio.
 
 Visión: Convertirnos en la plataforma de referencia para que carnicerías independientes compitan digitalmente frente a supermercados y cadenas, con una arquitectura pensada para escalar a más locales.
 
-## Sección 2. Análisis del Mercado
+# Sección 2. Análisis del Mercado
 
-# Investigación de mercado
+## Investigación de mercado
 
 Se analizaron tres competidores directos del sector:
 
@@ -23,18 +23,18 @@ Merkarnes: catálogo, domicilios, pagos digitales, promociones. Su fortaleza es 
 
 Ninguno de los tres combina especialización de carnicería con un panel de gestión operativa robusto (inventario, alertas de stock, reportes en tiempo real). Ese es el espacio que ocupa nuestra propuesta.
 
-# Segmentación del Mercado
+##  Segmentación del Mercado
 
 Clientes actuales: ya compran en el local físico y buscan comodidad, evitando el desplazamiento y ahorrando tiempo.
 Clientes potenciales: están dentro de la zona de cobertura pero no conocían el negocio, o preferían supermercados y otras plataformas por conveniencia. Con la plataforma pueden acceder a carnicería especializada desde el celular o el computador.
 
-# Clientes Objetivo
+##  Clientes Objetivo
 
 El comprador de carnicería especializada valora la calidad y variedad de los cortes, pero hoy elige el supermercado por conveniencia, no porque el producto sea mejor. La plataforma ataca directamente esa fricción de conveniencia sin pedirle al cliente que sacrifique calidad. Por eso los requisitos no funcionales priorizan diseño mobile-first, tiempos de respuesta bajos y un botón de pedido rápido por WhatsApp: el cliente objetivo decide rápido y desde el celular.
 
-## Sección 3. Producto o Servicio
+# Sección 3. Producto o Servicio
 
-# Descripción del Producto/Servicio
+## Descripción del Producto/Servicio
 
 La plataforma es una SPA responsive que incluye:
 
@@ -46,7 +46,7 @@ Backend como monolito modular (auth, catálogo, carrito/pedidos, pagos, notifica
 
 Esta solución elimina el desplazamiento obligatorio, da visibilidad de precios y cortes antes de comprar, y habilita pago y domicilio digital: los mismos puntos identificados como barrera para el negocio.
 
-# Propuesta de Valor
+##  Propuesta de Valor
 
 Frente a la competencia, el diferenciador no está en el catálogo ni en el domicilio, funcionalidades que ya ofrecen los tres competidores analizados, sino en la capa de gestión para el negocio: dashboard administrativo con inventario, pedidos y reportes en tiempo real, alertas de bajo stock, y espacio reservado para analítica de ventas y pronóstico de demanda en una segunda versión.
 
