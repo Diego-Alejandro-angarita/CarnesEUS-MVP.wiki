@@ -7,4 +7,4 @@
 
 **Sprint 1**
 - [Caso de negocio](https://github.com/Diego-Alejandro-angarita/CarnesEUS-MVP/wiki/Caso-de-negocio)
-- [Casos de prueba] (https://github.com/Diego-Alejandro-angarita/CarnesEUS-MVP/wiki/Casos-de-Prueba)
+- [Casos de prueba](https://github.com/Diego-Alejandro-angarita/CarnesEUS-MVP/wiki/Casos-de-Prueba)
