@@ -10,3 +10,4 @@
 - [Casos de prueba](https://github.com/Diego-Alejandro-angarita/CarnesEUS-MVP/wiki/Casos-de-Prueba)
 
 **Sprint 2**
+- [Pruebas automatizadas](https://github.com/Diego-Alejandro-angarita/CarnesEUS-MVP/wiki/Pruebas-automatizadas)
