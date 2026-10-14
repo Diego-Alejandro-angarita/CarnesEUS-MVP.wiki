@@ -19,15 +19,17 @@
 | FR-04 | El `PATCH` responde exactamente el contrato guardado en `fr04_modificacion_exitosa.json` | Slug repetido y precio 0 → el cuerpo del 400 coincide con `fr04_modificacion_rechazada.json` y el producto no cambia | `backend/tests/funcionalidades/test_fr04_modificar_producto_golden.py` |
 | FR-05 | `DELETE` archiva el producto y desaparece de la administración, el catálogo, la búsqueda y el selector de promociones; la ficha sigue respondiendo | Eliminar un id inexistente o ya eliminado → 404 sin alterar el catálogo | `backend/tests/funcionalidades/test_fr05_eliminar_producto_integracion.py` |
 | FR-09 | Agotar desde el listado → la etiqueta pasa a *Agotado* y el catálogo lo muestra agotado | El servidor responde 500 → aviso de error, la etiqueta sigue en *Disponible* y en la base no cambió nada | `frontend/e2e/fr09-cambiar-disponibilidad.e2e.ts` |
-### FR-11 Sistema de pago
-| Caso | Prueba |
-|---|---|
-| **Happy path** | La transferencia deja el pedido "por confirmar" y devuelve los datos de la cuenta (`test_transferencia_deja_el_pedido_por_confirmar_y_da_los_datos_de_la_cuenta`); la contraentrega con QR y con datáfono deja el pedido "por cobrar" |
-| **Flujo alternativo** | Un carrito vacío no se puede comprar (`test_carrito_vacio_no_se_puede_comprar`); un método de pago inválido se rechaza (`test_solo_se_aceptan_los_tres_metodos`); un producto agotado no se cobra y sigue en el carrito |
-| **Archivos** | `backend/tests/test_pedidos.py`, `frontend/src/app/features/checkout/checkout.spec.ts` |
+
+## Detalle de cada prueba
+
+| FR | Happy path | Flujo alternativo | Archivo |
+|---|---|---|---|
+| FR-00 | La página del catálogo no gana consultas ni tiempo al pasar de 5 a 500 productos | Un `page_size=100000` se recorta a 100 sin disparar el costo | `backend/tests/funcionalidades/test_fr00_catalogo_rendimiento.py` |
+| FR-03 | Alta con datos válidos → 201, slug calculado y producto visible en el catálogo | Alta con precio 0 → 400 con el mensaje en `precio`, el catálogo sigue vacío | `backend/tests/funcionalidades/features/crear_producto.feature` + `test_fr03_crear_producto_escenarios.py` |
+| FR-04 | El `PATCH` responde exactamente el contrato guardado en `fr04_modificacion_exitosa.json` | Slug repetido y precio 0 → el cuerpo del 400 coincide con `fr04_modificacion_rechazada.json` y el producto no cambia | `backend/tests/funcionalidades/test_fr04_modificar_producto_golden.py` |
+| FR-05 | `DELETE` archiva el producto y desaparece de la administración, el catálogo, la búsqueda y el selector de promociones; la ficha sigue respondiendo | Eliminar un id inexistente o ya eliminado → 404 sin alterar el catálogo | `backend/tests/funcionalidades/test_fr05_eliminar_producto_integracion.py` |
+| FR-09 | Agotar desde el listado → la etiqueta pasa a *Agotado* y el catálogo lo muestra agotado | El servidor responde 500 → aviso de error, la etiqueta sigue en *Disponible* y en la base no cambió nada | `frontend/e2e/fr09-cambiar-disponibilidad.e2e.ts` |
+| FR-11 | La transferencia deja el pedido *por confirmar* y devuelve los datos de la cuenta; la contraentrega con QR y con datáfono deja el pedido *por cobrar*; el carrito se vacía solo con lo comprado | Carrito vacío → 400 y no se crea pedido; método de pago inválido → 400; un producto agotado no se cobra y sigue en el carrito | `backend/tests/test_pedidos.py` + `frontend/src/app/features/checkout/checkout.spec.ts` |
 | FR-13 | Para cualquier precio (con o sin centavos) y porcentaje, el precio rebajado queda entre 0 y el de lista y en pesos enteros, salvo cuando redondear lo subiría sobre el de lista | Para cualquier mezcla de promociones vigentes, programadas, vencidas y pausadas, solo cuentan las vigentes y gana la mayor | `backend/tests/funcionalidades/test_fr13_promociones_propiedades.py` |
 | FR-12 | Se avanza paso a paso de *recibido* a *entregado* y cada cambio queda en el historial con su fecha | El personal intenta pasar un pedido *recibido* directo a *entregado* → 400 con el motivo (`no puede pasar a entregado`), y la etapa sigue en *recibido* | `backend/tests/test_estados_pedido.py` |
-### FR-15 Indicador de zona de cobertura
-| **Happy path** | Medellín / Laureles responde `cubierta: true` (`test_barrio_con_cobertura`); el indicador muestra "Sí llegamos" (`marca la zona como cubierta y avisa al padre`) |
-| **Flujo alternativo** | Medellín / Robledo responde `cubierta: false` (`test_barrio_sin_cobertura`); faltan datos responde 400 (`test_faltan_datos_responde_400`); el indicador muestra "Fuera de la zona" y avisa cuando la API falla |
-| **Archivos** | `backend/tests/test_cobertura.py`, `frontend/src/app/features/cobertura/indicador-cobertura.spec.ts` |
+| FR-15 | Medellín / Laureles responde `cubierta: true` y el indicador muestra "Sí llegamos" y avisa al componente padre | Medellín / Robledo responde `cubierta: false`; faltan datos → 400; si la API falla, el indicador muestra el error y no afirma ni niega la cobertura | `backend/tests/test_cobertura.py` + `frontend/src/app/features/cobertura/indicador-cobertura.spec.ts` |
