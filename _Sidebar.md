@@ -16,5 +16,6 @@
 **Sprint 3**
 - [Caso de negocio](https://github.com/Diego-Alejandro-angarita/CarnesEUS-MVP/wiki/1.-Caso-de-negocio)
 - [Gestion de riesgos](https://github.com/Diego-Alejandro-angarita/CarnesEUS-MVP/wiki/2.-Gestion-de-riesgos)
+- [Resultados de la pruebas de usabilidad](https://github.com/Diego-Alejandro-angarita/CarnesEUS-MVP/wiki/Resultados-de-las-pruebas-de-usabilidad)
 - [Viabilidad](https://github.com/Diego-Alejandro-angarita/CarnesEUS-MVP/wiki/3.-Viabilidad)
 - [Cierre](https://github.com/Diego-Alejandro-angarita/CarnesEUS-MVP/wiki/4.-Cierre-del-proyecto)
