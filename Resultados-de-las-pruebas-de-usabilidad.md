@@ -132,7 +132,7 @@ Formato de cada celda: **resultado · tiempo · errores · satisfacción**. Resu
 |---|---|---|---|
 | ¿Qué fue lo más difícil? | Saber su comuna y encontrar el botón de WhatsApp en celular. | Calificar la compra. | Las fechas de la promoción. |
 | ¿Qué fue lo más fácil? | Ver promociones y el estado del pedido. | Encontrar los cortes y escribir por WhatsApp. | Cambiar etapas y agotar productos. |
-| ¿Volverías a usarla? | Ambos sí; uno preferiría una guía la primera vez. | Ambos sí, sobre todo para pedidos grandes, sin dejar de usar WhatsApp. | Ambos sí; uno pidió una guía de cómo crear promociones. |
+| ¿Volverías a usarla? | Ambos sí | Ambos sí, sobre todo para pedidos grandes, sin dejar de usar WhatsApp. | Ambos sí; uno pidió una guía de cómo crear promociones. |
 
 **Diferencia principal entre grupos:** los clientes nuevos necesitan **orientación** (cobertura, dónde está cada cosa), mientras que los habituales necesitan que la web **no sea más lenta que el WhatsApp** que ya usan. Para los habituales, el valor está en el seguimiento del pedido y las promociones, no en descubrir el catálogo.
 
