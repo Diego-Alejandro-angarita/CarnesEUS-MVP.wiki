@@ -12,3 +12,6 @@
 **Sprint 2**
 - [Pruebas automatizadas](https://github.com/Diego-Alejandro-angarita/CarnesEUS-MVP/wiki/Pruebas-automatizadas)
 - [Protocolo Pruebas de Usabilidad](https://github.com/Diego-Alejandro-angarita/CarnesEUS-MVP/wiki/Protocolo-Pruebas-de-Usabilidad)
+
+**Sprint 3**
+- [Caso de negocio] (https://github.com/Diego-Alejandro-angarita/CarnesEUS-MVP/wiki/1.-Caso-de-negocio)
