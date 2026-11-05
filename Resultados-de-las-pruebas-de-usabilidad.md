@@ -162,3 +162,7 @@ Formato de cada celda: **resultado · tiempo · errores · satisfacción**. Resu
 3. **La calificación de compras debe cambiar de momento**: la hipótesis del Sprint 2 se refutó y la solución es moverla a pedidos entregados (HU-S4-02).
 4. **El panel de administración está listo para el personal** (88 % de éxito); solo la creación de promociones generó dudas con las fechas.
 5. **Limitación:** con 2 participantes por grupo, las diferencias entre grupos son indicativas, no concluyentes. Se recomienda ampliar la muestra de cada grupo en una siguiente iteración.
+
+<img width="450" height="600" alt="WhatsApp Image 2026-11-04 at 11 48 29" src="https://github.com/user-attachments/assets/66c5197f-f786-4dde-b0d1-32328dec0762" />
+
+<img width="450" height="600" alt="WhatsApp Image 2026-11-04 at 11 52 53" src="https://github.com/user-attachments/assets/09e5ae0a-4ad1-41e8-a44a-587ee58e62d4" />
